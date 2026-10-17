@@ -104,7 +104,7 @@ Design notes, for the curious:
 
 ## Contributing
 
-PRs welcome. Every PR validates the skill's `SKILL.md` against the
+PRs welcome. Every PR that touches a `SKILL.md` validates it against the
 [Agent Skills spec](https://agentskills.io/specification) via
 `.github/scripts/validate_skills.py`. Run the same check before you commit with
 `git config core.hooksPath .githooks`.
